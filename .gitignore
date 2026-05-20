@@ -1,0 +1,8 @@
+# Rust
+service/src-tauri/target/
+
+# Node
+service/web/node_modules/
+
+# Build output
+build_outputs/
